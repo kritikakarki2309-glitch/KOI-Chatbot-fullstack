@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/static/css/main.eacc6152.css",
+    "main.js": "/static/js/main.b6b6ea94.js",
+    "static/media/koi-logo.png": "/static/media/koi-logo.b382a5400bf1967ff2c8.png",
+    "index.html": "/index.html",
+    "main.eacc6152.css.map": "/static/css/main.eacc6152.css.map",
+    "main.b6b6ea94.js.map": "/static/js/main.b6b6ea94.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.eacc6152.css",
+    "static/js/main.b6b6ea94.js"
+  ]
+}
